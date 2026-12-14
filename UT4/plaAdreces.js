@@ -6,7 +6,6 @@ let equips = 0
 let cont = 1
 let aulaIP = 0
 let e = 1
-let numero = e < 10 ? "0" + e : e;
 
 console.log('=== PLA DE ADREÇAMENT · NETLLEVANT ===')
 
@@ -15,11 +14,11 @@ do {
 } while (tercer < 0 || tercer > 255)
 
 do {
-    aules = Number(prompt('Nombre de aules (1-4):'))
+    aules = Number(prompt('Nombre de aules (1-4): '))
 } while (aules < 1 || aules > 4)
 
 do {
-    equips = Number(prompt('Equips per aula (1-30):'))
+    equips = Number(prompt('Equips per aula (1-30): '))
 } while (equips < 1 || equips > 30)
 
 console.log('Xarxa: 192.168.5.0/24 · Router: 192.168.5.1');
@@ -100,3 +99,14 @@ for (let a = 1; a <= aules; a++) {
             break;
     }
 }
+
+let numero = e < 10 ? "0" + e : e;
+let totalEquips =+ equips
+let ocupades = 2 + equips
+let lliures = 254 - ocupades
+
+console.log();
+console.log('--- RESUM ---');
+console.log(`Equips: ${totalEquips}`);
+console.log(`Adreces ocupades: ${ocupades}`);
+console.log(`Adreces lliures: ${lliures}`);
